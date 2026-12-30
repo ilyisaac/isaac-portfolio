@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isaac Ugburo | Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Isaac Ugburo, Mechatronics and Industrial Instrumentation Engineering student at BIUST, focused on industrial automation and control.">
+<link rel="icon" href="assets/images/isaac-portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="mark" id="mark">ISAAC UGBURO</div>
+    <nav class="nav" aria-label="Sections">
+      <span class="nav-links" id="nav-links"></span>
+      <button class="toggle" id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </nav>
+  </header>
+
+  <div class="preview" id="preview" hidden>
+    <p>Showing your unpublished draft. Visitors still see the published version.</p>
+    <div class="acts">
+      <a class="btn ghost sm" href="admin.html">Open admin</a>
+      <a class="btn ghost sm" href="index.html?published">View as visitors</a>
+      <button class="btn ghost sm" id="discard-draft" type="button">Discard draft</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+  <footer id="footer"></footer>
+</div>
+
+<dialog id="lightbox" class="lightbox" aria-label="Picture viewer">
+  <img alt="">
+  <p class="cap"></p>
+</dialog>
+
+<script src="data/content.js"></script>
+<script src="js/store.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
